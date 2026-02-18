@@ -147,4 +147,4 @@ As a final point, it is recommended that the client implement a billing or invoi
 # 👤 Author
 
 **Andrés Mauricio Ruiz Anturi**  
-Finance Specialist and Data Analyst  
+Finance Specialist & Data Analyst  
